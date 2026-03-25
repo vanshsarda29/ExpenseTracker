@@ -1,0 +1,141 @@
+.budget-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ─── Budget Setter ────────────────────────── */
+.budget-setter {
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.budget-setter__label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0 0 0.75rem;
+}
+
+.budget-setter__view {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.budget-setter__amount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.budget-setter__edit {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.budget-setter__input {
+  max-width: 200px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* ─── Category Breakdown ───────────────────── */
+.budget-categories {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.budget-categories__list {
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.budget-categories__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem;
+}
+
+.empty-text {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* ─── Category Row ─────────────────────────── */
+.category-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.category-row__info {
+  display: flex;
+  justify-content: space-between;
+  min-width: 200px;
+  flex-shrink: 0;
+}
+
+.category-row__name {
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.category-row__amount {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.category-row__bar {
+  flex: 1;
+  height: 6px;
+  background: var(--surface-elevated);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.category-row__fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: 6px;
+  transition: width 0.4s ease;
+}
+
+.category-row__pct {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 600;
+  min-width: 40px;
+  text-align: right;
+}
+
+/* ─── Responsive ───────────────────────────── */
+@media (max-width: 768px) {
+  .budget-categories {
+    grid-template-columns: 1fr;
+  }
+
+  .category-row__info {
+    min-width: 140px;
+  }
+
+  .budget-setter__amount {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,57 @@
+.chart-card {
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+
+.chart-card:hover {
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+.chart-card__title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 1.25rem;
+}
+
+.chart-card--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+}
+
+.chart-card__empty-text {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* ─── Custom Tooltip ────────────────────────── */
+.chart-tooltip {
+  background: var(--surface-elevated);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.6rem 0.9rem;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.chart-tooltip__label {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+}
+
+.chart-tooltip__value {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin: 0.15rem 0;
+}
+
+/* ─── Recharts overrides ────────────────────── */
+.recharts-default-legend {
+  padding-top: 0.5rem !important;
+}
